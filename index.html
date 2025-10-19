@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        form {
+            display: inline-block;
+            text-align: left;
+            border: 1px solid #ccc;
+            padding: 50px;
+            border-radius: 6px;
+            margin-top: 70px;
+           
+        }
+
+        label {
+            display: inline-block;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        input,
+        select {
+            gap: 5px;
+            margin: 5px 0;
+            padding: 5px;
+            width: 95%;
+           
+        }
+
+        button {
+            background-color: #4512c8;
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            cursor: pointer;
+            margin-top: 30px;
+            border-radius: 5px;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <form>
+        <h2>Registration Form</h2>
+        <div><label>Full name</label></div>
+        <input type="text" placeholder="Enter your name" required>
+
+        <div>
+            <label>Email</label>
+        </div>
+        <input type="email" placeholder="Enter your email" required>
+
+        <div><label>Password</label></div>
+        <input type="password" placeholder="Enter your password" required>
+
+        <div>
+            <label>Gender</label>
+            <select> <option value="male">Male</option>
+            <option value="Female">Female</option></select>
+           
+        </div>
+        <div>
+            <label>Date of Birth</label>
+        </div>
+        <input type="date" placeholder="">
+
+
+        <button>Register</button>
+    </form>
+</body>
+
+</html>
